@@ -3,7 +3,7 @@
 **Brief**
 Monitor and manage alerts using Splunk to determine if an event is a true or false positive and document your findings accurately for upper management.
 
-**Tools**
+**Tools**  
 TryDetectThis  
 Splunk
 
